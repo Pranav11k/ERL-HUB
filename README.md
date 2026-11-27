@@ -11,6 +11,17 @@ ERL-HUB is a C++ console-based project designed to demonstrate the use of Object
 - Menu-driven command-line interface
 - Structured and easy-to-use navigation
 
+
+## 👨‍💻 Contributors
+
+- **Pranav Koli** — 04196402725
+- **Ish** — 03996402725
+
+**Section:** 3C20  
+**Year:** 2nd Year  
+**Department:** Computer Science & Engineering  
+**College:** MAIT
+
 ## 🛠️ Technologies Used
 
 - **Language:** C++
