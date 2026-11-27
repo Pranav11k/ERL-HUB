@@ -45,35 +45,6 @@ On Linux/macOS:
 ./erl_hub
 ```
 
-## 📂 Project Structure
 
-```text
-ERL-HUB/
-├── main.cpp
-├── README.md
-└── ERL_HUB_Project_Report.pdf
-```
 
-*Update this structure if your repository contains additional source files or folders.*
 
-## 🎯 Objective
-
-The main objective of ERL-HUB is to apply fundamental OOP concepts in C++ while developing a basic system for managing emergency response units.
-
-## 👨‍💻 Contributors
-
-- **Pranav Koli** — 04196402725
-- **Ish** — 03996402725
-
-**Section:** 3C20  
-**Year:** 2nd Year  
-**Department:** Computer Science & Engineering  
-**College:** MAIT
-
-## 📄 Project Report
-
-The project report is included in the repository for documentation and academic submission purposes.
-
----
-
-*Developed as an academic C++ Object-Oriented Programming project.*
